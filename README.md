@@ -1,39 +1,30 @@
 # Faire Durer
 
-Textes de présentation et de confidentialité de l’application Faire Durer, qui permet de scanner des reçus et factures puis d’exporter les informations au format CSV.
+Textes de présentation et de confidentialité de l’application **Faire Durer**, un calculateur de décaissement et d’intérêts composés.
 
-> **Brouillon à compléter avant utilisation officielle :** remplacer l’adresse e-mail de contact ci-dessous et vérifier que les pratiques réelles de l’application correspondent à cette politique.
+> **Brouillon à compléter avant utilisation officielle :** remplacer les champs éditeur et contact, puis vérifier que les pratiques réelles de l’application correspondent à cette politique.
 
 ## Présentation marketing
 
-### Vos reçus et factures, prêts à être exploités.
+### Faites durer votre capital
 
-Scannez vos reçus et factures avec Faire Durer, puis exportez les informations au format CSV pour les consulter ou les organiser dans vos outils.
+Faire Durer vous aide à estimer l’évolution d’un capital lorsque vous effectuez des décaissements et que les intérêts composés s’appliquent au fil du temps. Saisissez vos hypothèses et consultez une projection pour mieux comprendre l’effet de vos choix.
 
-**Comment ça marche**
-1. Scannez un reçu ou une facture.
-2. Vérifiez les informations extraites.
-3. Exportez-les au format CSV.
-
-Faire Durer traite vos documents directement sur votre appareil. Aucune donnée personnelle n’est collectée ni envoyée à nos serveurs.
+Les résultats sont des estimations fondées sur les informations saisies. Ils ne garantissent pas les rendements futurs et ne constituent pas un conseil financier.
 
 ## Politique de confidentialité
 
 **Dernière mise à jour : 21 décembre 2026**
 
-Faire Durer vous aide à scanner des reçus et factures et à exporter les informations au format CSV.
+Faire Durer est un calculateur de décaissement et d’intérêts composés.
 
 ### Données traitées
 
-Les reçus, factures et fichiers générés sont traités et conservés sur votre appareil. L’application ne collecte ni ne transmet ces données à un serveur. Elle ne demande pas de compte et n’intègre pas d’outil d’analyse.
-
-### Accès à la caméra et aux fichiers
-
-L’accès à la caméra ou aux fichiers peut être utilisé lorsque vous choisissez de scanner ou d’importer un document. L’export CSV est effectué à votre demande. Vous gardez le contrôle des fichiers enregistrés ou partagés depuis votre appareil.
+Les paramètres saisis pour les calculs et les résultats affichés sont traités directement sur votre appareil. Selon les informations fournies, l’application ne collecte ni ne transmet ces données à un serveur. Elle ne demande pas de compte et n’intègre pas de service d’analyse.
 
 ### Conservation et suppression
 
-Les documents et exports restent sur votre appareil. Vous pouvez les supprimer depuis l’application, si cette fonction est proposée, ou au moyen des outils de gestion de fichiers de votre appareil.
+Les données de calcul restent sur votre appareil. Vous pouvez les supprimer depuis l’application, si cette fonction est proposée, ou au moyen des outils de gestion de votre appareil.
 
 ### Modifications et contact
 
